@@ -1,0 +1,4 @@
+Hub,Vehicle ID,Model,Battery,Status,Rental Price
+Downtown,C101,Tesla Model Y,90,Available,100
+Downtown,C102,Tesla Model X,85,Under Maintenance,120
+Airport,S101,Ather 450X,80,On Trip,20

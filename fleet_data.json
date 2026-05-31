@@ -1,0 +1,28 @@
+{
+    "ana": [],
+    "Downtown": [
+        {
+            "vehicle_id": "C101",
+            "model": "Tesla Model Y",
+            "battery": 90,
+            "status": "Available",
+            "rental_price": 100
+        },
+        {
+            "vehicle_id": "C102",
+            "model": "Tesla Model X",
+            "battery": 85,
+            "status": "Under Maintenance",
+            "rental_price": 120
+        }
+    ],
+    "Airport": [
+        {
+            "vehicle_id": "S101",
+            "model": "Ather 450X",
+            "battery": 80,
+            "status": "On Trip",
+            "rental_price": 20
+        }
+    ]
+}
